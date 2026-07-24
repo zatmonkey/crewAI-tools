@@ -51,6 +51,7 @@ from .tools import (
     MongoDBVectorSearchTool,
     MultiOnTool,
     MySQLSearchTool,
+    NewsflashNewsTool,
     NL2SQLTool,
     OCRTool,
     OxylabsAmazonProductScraperTool,
